@@ -53,6 +53,15 @@ function image(el, group, groupLabel, role, label) {
   meta[key] = { group, groupLabel, label, type: 'image', order: order++ };
 }
 
+// annotate an <a>'s href as an editable url field
+function href(el, group, groupLabel, role, label) {
+  if (!el || el.tagName !== 'A') return;
+  const key = `${group}.${role}`;
+  el.setAttribute('data-href-k', key);
+  content[key] = el.getAttribute('href') || '';
+  meta[key] = { group, groupLabel, label, type: 'url', order: order++ };
+}
+
 const $ = (sel, scope = root) => scope.querySelector(sel);
 const $$ = (sel, scope = root) => scope.querySelectorAll(sel);
 const sec = (id) => $(`#${id}`) || root;
@@ -82,7 +91,18 @@ const sec = (id) => $(`#${id}`) || root;
   text($('.hero-sub', s), g, gl, 'sub', '소개 문단');
   const btns = $$('.hero-actions .btn', s);
   text(btns[0], g, gl, 'btn1', '버튼1 문구');
+  href(btns[0], g, gl, 'btn1Href', '버튼1 링크 URL');
   text(btns[1], g, gl, 'btn2', '버튼2 문구');
+  href(btns[1], g, gl, 'btn2Href', '버튼2 링크 URL');
+}
+
+/* ---------------- HERITAGE STRIP ---------------- */
+{
+  const g = 'heritage', gl = '헤리티지 스트립';
+  $$('.heritage-strip .h-item').forEach((item, i) => {
+    text($('strong', item), g, gl, `num${i}`, `항목 ${i + 1} 수치`);
+    text($('span', item), g, gl, `label${i}`, `항목 ${i + 1} 설명`);
+  });
 }
 
 /* ---------------- THUMB TRAY ---------------- */
@@ -160,6 +180,11 @@ const sec = (id) => $(`#${id}`) || root;
   text($('.section-title', s), g, gl, 'title', '제목(HTML 가능)');
   const lead = $('.section-lead', s);
   if (lead) text(lead, g, gl, 'lead', '설명');
+  $$('.stats .stat', s).forEach((st, i) => {
+    const cg = `stat${i}`, cgl = `통계 ${i + 1}`;
+    text($('.stat-label', st), cg, cgl, 'label', '라벨');
+    text($('.stat-desc', st), cg, cgl, 'desc', '설명');
+  });
 }
 
 /* ---------------- ANNIVERSARY ---------------- */
@@ -221,10 +246,21 @@ const sec = (id) => $(`#${id}`) || root;
   const s = sec('contact'), g = 'contact', gl = '문의(CTA)';
   text($('.eyebrow', s), g, gl, 'eyebrow', '라벨');
   text($('h3', s), g, gl, 'title', '제목(HTML 가능)');
-  text($('.cta-block p, .inner p', s), g, gl, 'body', '설명');
+  text($('.inner p', s), g, gl, 'body', '설명');
+  $$('.cta-tracks .cta-track', s).forEach((t, i) => {
+    const cg = `track${i}`, cgl = `문의 트랙 ${i + 1}`;
+    text($('.t-label', t), cg, cgl, 'label', '대상 라벨');
+    text($('h4', t), cg, cgl, 'title', '제목');
+    text($('p', t), cg, cgl, 'desc', '설명');
+    const b = $('.btn', t);
+    text(b, cg, cgl, 'btn', '버튼 문구');
+    href(b, cg, cgl, 'btnHref', '버튼 링크 URL');
+  });
   const btns = $$('.cta-row .btn', s);
   text(btns[0], g, gl, 'btn1', '버튼1');
+  href(btns[0], g, gl, 'btn1Href', '버튼1 링크 URL');
   text(btns[1], g, gl, 'btn2', '버튼2');
+  href(btns[1], g, gl, 'btn2Href', '버튼2 링크 URL');
 }
 
 /* ---------------- PORTFOLIO ---------------- */
@@ -237,6 +273,7 @@ const sec = (id) => $(`#${id}`) || root;
     const cg = `pf${i}`, cgl = `포트폴리오 ${i + 1}`;
     const im = $('img', t);
     if (im) image(im, cg, cgl, 'img', '이미지');
+    text($('.tile-platform', t), cg, cgl, 'tag', '카테고리 뱃지');
     text($('.tile-info h4', t), cg, cgl, 'title', '제목');
     text($('.tile-info p', t), cg, cgl, 'desc', '설명');
     // editable outbound link (href) for linked cards

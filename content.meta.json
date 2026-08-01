@@ -97,1810 +97,2069 @@
     "type": "html",
     "order": 13
   },
+  "hero.btn1Href": {
+    "group": "hero",
+    "groupLabel": "히어로(첫 화면)",
+    "label": "버튼1 링크 URL",
+    "type": "url",
+    "order": 14
+  },
   "hero.btn2": {
     "group": "hero",
     "groupLabel": "히어로(첫 화면)",
     "label": "버튼2 문구",
     "type": "text",
-    "order": 14
+    "order": 15
+  },
+  "hero.btn2Href": {
+    "group": "hero",
+    "groupLabel": "히어로(첫 화면)",
+    "label": "버튼2 링크 URL",
+    "type": "url",
+    "order": 16
+  },
+  "heritage.num0": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 1 수치",
+    "type": "text",
+    "order": 17
+  },
+  "heritage.label0": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 1 설명",
+    "type": "text",
+    "order": 18
+  },
+  "heritage.num1": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 2 수치",
+    "type": "text",
+    "order": 19
+  },
+  "heritage.label1": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 2 설명",
+    "type": "text",
+    "order": 20
+  },
+  "heritage.num2": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 3 수치",
+    "type": "text",
+    "order": 21
+  },
+  "heritage.label2": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 3 설명",
+    "type": "text",
+    "order": 22
+  },
+  "heritage.num3": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 4 수치",
+    "type": "text",
+    "order": 23
+  },
+  "heritage.label3": {
+    "group": "heritage",
+    "groupLabel": "헤리티지 스트립",
+    "label": "항목 4 설명",
+    "type": "text",
+    "order": 24
   },
   "thumbs.img0": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 1 이미지",
     "type": "image",
-    "order": 15
+    "order": 25
   },
   "thumbs.label0": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 1 라벨",
     "type": "text",
-    "order": 16
+    "order": 26
   },
   "thumbs.img1": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 2 이미지",
     "type": "image",
-    "order": 17
+    "order": 27
   },
   "thumbs.label1": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 2 라벨",
     "type": "text",
-    "order": 18
+    "order": 28
   },
   "thumbs.img2": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 3 이미지",
     "type": "image",
-    "order": 19
+    "order": 29
   },
   "thumbs.label2": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 3 라벨",
     "type": "text",
-    "order": 20
+    "order": 30
   },
   "thumbs.img3": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 4 이미지",
     "type": "image",
-    "order": 21
+    "order": 31
   },
   "thumbs.label3": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 4 라벨",
     "type": "text",
-    "order": 22
+    "order": 32
   },
   "thumbs.img4": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 5 이미지",
     "type": "image",
-    "order": 23
+    "order": 33
   },
   "thumbs.label4": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 5 라벨",
     "type": "text",
-    "order": 24
+    "order": 34
   },
   "thumbs.img5": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 6 이미지",
     "type": "image",
-    "order": 25
+    "order": 35
   },
   "thumbs.label5": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 6 라벨",
     "type": "text",
-    "order": 26
+    "order": 36
   },
   "thumbs.img6": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 7 이미지",
     "type": "image",
-    "order": 27
+    "order": 37
   },
   "thumbs.label6": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 7 라벨",
     "type": "text",
-    "order": 28
+    "order": 38
   },
   "thumbs.img7": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 8 이미지",
     "type": "image",
-    "order": 29
+    "order": 39
   },
   "thumbs.label7": {
     "group": "thumbs",
     "groupLabel": "썸네일 트레이",
     "label": "썸네일 8 라벨",
     "type": "text",
-    "order": 30
+    "order": 40
   },
   "story.eyebrow": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "라벨",
     "type": "text",
-    "order": 31
+    "order": 41
   },
   "story.title": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 32
+    "order": 42
   },
   "story.leadSub": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "영문 보조문구",
     "type": "text",
-    "order": 33
+    "order": 43
   },
   "story.body": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "본문",
     "type": "textarea",
-    "order": 34
+    "order": 44
   },
   "story.btn": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "버튼 문구",
     "type": "html",
-    "order": 35
+    "order": 45
   },
   "story.img": {
     "group": "story",
     "groupLabel": "회사 소개",
     "label": "이미지",
     "type": "image",
-    "order": 36
+    "order": 46
   },
   "solutions.eyebrow": {
     "group": "solutions",
     "groupLabel": "솔루션 섹션",
     "label": "라벨",
     "type": "text",
-    "order": 37
+    "order": 47
   },
   "solutions.title": {
     "group": "solutions",
     "groupLabel": "솔루션 섹션",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 38
+    "order": 48
   },
   "solutions.lead": {
     "group": "solutions",
     "groupLabel": "솔루션 섹션",
     "label": "설명",
     "type": "text",
-    "order": 39
+    "order": 49
   },
   "sol_card0.img": {
     "group": "sol_card0",
     "groupLabel": "솔루션 카드 1",
     "label": "이미지",
     "type": "image",
-    "order": 40
+    "order": 50
   },
   "sol_card0.tag": {
     "group": "sol_card0",
     "groupLabel": "솔루션 카드 1",
     "label": "뱃지",
     "type": "text",
-    "order": 41
+    "order": 51
   },
   "sol_card0.title": {
     "group": "sol_card0",
     "groupLabel": "솔루션 카드 1",
     "label": "제목",
     "type": "text",
-    "order": 42
+    "order": 52
   },
   "sol_card0.en": {
     "group": "sol_card0",
     "groupLabel": "솔루션 카드 1",
     "label": "영문",
     "type": "text",
-    "order": 43
+    "order": 53
   },
   "sol_card0.desc": {
     "group": "sol_card0",
     "groupLabel": "솔루션 카드 1",
     "label": "설명",
     "type": "textarea",
-    "order": 44
+    "order": 54
   },
   "sol_card1.img": {
     "group": "sol_card1",
     "groupLabel": "솔루션 카드 2",
     "label": "이미지",
     "type": "image",
-    "order": 45
+    "order": 55
   },
   "sol_card1.tag": {
     "group": "sol_card1",
     "groupLabel": "솔루션 카드 2",
     "label": "뱃지",
     "type": "text",
-    "order": 46
+    "order": 56
   },
   "sol_card1.title": {
     "group": "sol_card1",
     "groupLabel": "솔루션 카드 2",
     "label": "제목",
     "type": "text",
-    "order": 47
+    "order": 57
   },
   "sol_card1.en": {
     "group": "sol_card1",
     "groupLabel": "솔루션 카드 2",
     "label": "영문",
     "type": "text",
-    "order": 48
+    "order": 58
   },
   "sol_card1.desc": {
     "group": "sol_card1",
     "groupLabel": "솔루션 카드 2",
     "label": "설명",
     "type": "textarea",
-    "order": 49
+    "order": 59
   },
   "sol_card2.img": {
     "group": "sol_card2",
     "groupLabel": "솔루션 카드 3",
     "label": "이미지",
     "type": "image",
-    "order": 50
+    "order": 60
   },
   "sol_card2.tag": {
     "group": "sol_card2",
     "groupLabel": "솔루션 카드 3",
     "label": "뱃지",
     "type": "text",
-    "order": 51
+    "order": 61
   },
   "sol_card2.title": {
     "group": "sol_card2",
     "groupLabel": "솔루션 카드 3",
     "label": "제목",
     "type": "text",
-    "order": 52
+    "order": 62
   },
   "sol_card2.en": {
     "group": "sol_card2",
     "groupLabel": "솔루션 카드 3",
     "label": "영문",
     "type": "text",
-    "order": 53
+    "order": 63
   },
   "sol_card2.desc": {
     "group": "sol_card2",
     "groupLabel": "솔루션 카드 3",
     "label": "설명",
     "type": "textarea",
-    "order": 54
+    "order": 64
   },
   "sol_card3.img": {
     "group": "sol_card3",
     "groupLabel": "솔루션 카드 4",
     "label": "이미지",
     "type": "image",
-    "order": 55
+    "order": 65
   },
   "sol_card3.tag": {
     "group": "sol_card3",
     "groupLabel": "솔루션 카드 4",
     "label": "뱃지",
     "type": "text",
-    "order": 56
+    "order": 66
   },
   "sol_card3.title": {
     "group": "sol_card3",
     "groupLabel": "솔루션 카드 4",
     "label": "제목",
     "type": "text",
-    "order": 57
+    "order": 67
   },
   "sol_card3.en": {
     "group": "sol_card3",
     "groupLabel": "솔루션 카드 4",
     "label": "영문",
     "type": "text",
-    "order": 58
+    "order": 68
   },
   "sol_card3.desc": {
     "group": "sol_card3",
     "groupLabel": "솔루션 카드 4",
     "label": "설명",
     "type": "textarea",
-    "order": 59
+    "order": 69
   },
   "lineup.eyebrow": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "라벨",
     "type": "text",
-    "order": 60
+    "order": 70
   },
   "lineup.title": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 61
+    "order": 71
   },
   "lineup.lead": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "설명",
     "type": "textarea",
-    "order": 62
+    "order": 72
   },
   "lineup.tab0": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "탭 1",
     "type": "text",
-    "order": 63
+    "order": 73
   },
   "lineup.tab1": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "탭 2",
     "type": "text",
-    "order": 64
+    "order": 74
   },
   "lineup.tab2": {
     "group": "lineup",
     "groupLabel": "제품 라인업",
     "label": "탭 3",
     "type": "text",
-    "order": 65
+    "order": 75
   },
   "tile0.img": {
     "group": "tile0",
     "groupLabel": "라인업 타일 1",
     "label": "이미지",
     "type": "image",
-    "order": 66
+    "order": 76
   },
   "tile0.platform": {
     "group": "tile0",
     "groupLabel": "라인업 타일 1",
     "label": "뱃지",
     "type": "text",
-    "order": 67
+    "order": 77
   },
   "tile0.title": {
     "group": "tile0",
     "groupLabel": "라인업 타일 1",
     "label": "제목",
     "type": "text",
-    "order": 68
+    "order": 78
   },
   "tile0.desc": {
     "group": "tile0",
     "groupLabel": "라인업 타일 1",
     "label": "설명",
     "type": "text",
-    "order": 69
+    "order": 79
   },
   "tile1.img": {
     "group": "tile1",
     "groupLabel": "라인업 타일 2",
     "label": "이미지",
     "type": "image",
-    "order": 70
+    "order": 80
   },
   "tile1.platform": {
     "group": "tile1",
     "groupLabel": "라인업 타일 2",
     "label": "뱃지",
     "type": "text",
-    "order": 71
+    "order": 81
   },
   "tile1.title": {
     "group": "tile1",
     "groupLabel": "라인업 타일 2",
     "label": "제목",
     "type": "text",
-    "order": 72
+    "order": 82
   },
   "tile1.desc": {
     "group": "tile1",
     "groupLabel": "라인업 타일 2",
     "label": "설명",
     "type": "text",
-    "order": 73
+    "order": 83
   },
   "tile2.img": {
     "group": "tile2",
     "groupLabel": "라인업 타일 3",
     "label": "이미지",
     "type": "image",
-    "order": 74
+    "order": 84
   },
   "tile2.platform": {
     "group": "tile2",
     "groupLabel": "라인업 타일 3",
     "label": "뱃지",
     "type": "text",
-    "order": 75
+    "order": 85
   },
   "tile2.title": {
     "group": "tile2",
     "groupLabel": "라인업 타일 3",
     "label": "제목",
     "type": "text",
-    "order": 76
+    "order": 86
   },
   "tile2.desc": {
     "group": "tile2",
     "groupLabel": "라인업 타일 3",
     "label": "설명",
     "type": "text",
-    "order": 77
+    "order": 87
   },
   "tile3.img": {
     "group": "tile3",
     "groupLabel": "라인업 타일 4",
     "label": "이미지",
     "type": "image",
-    "order": 78
+    "order": 88
   },
   "tile3.platform": {
     "group": "tile3",
     "groupLabel": "라인업 타일 4",
     "label": "뱃지",
     "type": "text",
-    "order": 79
+    "order": 89
   },
   "tile3.title": {
     "group": "tile3",
     "groupLabel": "라인업 타일 4",
     "label": "제목",
     "type": "text",
-    "order": 80
+    "order": 90
   },
   "tile3.desc": {
     "group": "tile3",
     "groupLabel": "라인업 타일 4",
     "label": "설명",
     "type": "text",
-    "order": 81
+    "order": 91
   },
   "tile4.img": {
     "group": "tile4",
     "groupLabel": "라인업 타일 5",
     "label": "이미지",
     "type": "image",
-    "order": 82
+    "order": 92
   },
   "tile4.platform": {
     "group": "tile4",
     "groupLabel": "라인업 타일 5",
     "label": "뱃지",
     "type": "text",
-    "order": 83
+    "order": 93
   },
   "tile4.title": {
     "group": "tile4",
     "groupLabel": "라인업 타일 5",
     "label": "제목",
     "type": "text",
-    "order": 84
+    "order": 94
   },
   "tile4.desc": {
     "group": "tile4",
     "groupLabel": "라인업 타일 5",
     "label": "설명",
     "type": "text",
-    "order": 85
+    "order": 95
   },
   "tile5.img": {
     "group": "tile5",
     "groupLabel": "라인업 타일 6",
     "label": "이미지",
     "type": "image",
-    "order": 86
+    "order": 96
   },
   "tile5.platform": {
     "group": "tile5",
     "groupLabel": "라인업 타일 6",
     "label": "뱃지",
     "type": "text",
-    "order": 87
+    "order": 97
   },
   "tile5.title": {
     "group": "tile5",
     "groupLabel": "라인업 타일 6",
     "label": "제목",
     "type": "text",
-    "order": 88
+    "order": 98
   },
   "tile5.desc": {
     "group": "tile5",
     "groupLabel": "라인업 타일 6",
     "label": "설명",
     "type": "text",
-    "order": 89
+    "order": 99
   },
   "tile6.img": {
     "group": "tile6",
     "groupLabel": "라인업 타일 7",
     "label": "이미지",
     "type": "image",
-    "order": 90
+    "order": 100
   },
   "tile6.platform": {
     "group": "tile6",
     "groupLabel": "라인업 타일 7",
     "label": "뱃지",
     "type": "text",
-    "order": 91
+    "order": 101
   },
   "tile6.title": {
     "group": "tile6",
     "groupLabel": "라인업 타일 7",
     "label": "제목",
     "type": "text",
-    "order": 92
+    "order": 102
   },
   "tile6.desc": {
     "group": "tile6",
     "groupLabel": "라인업 타일 7",
     "label": "설명",
     "type": "text",
-    "order": 93
+    "order": 103
   },
   "tile7.img": {
     "group": "tile7",
     "groupLabel": "라인업 타일 8",
     "label": "이미지",
     "type": "image",
-    "order": 94
+    "order": 104
   },
   "tile7.platform": {
     "group": "tile7",
     "groupLabel": "라인업 타일 8",
     "label": "뱃지",
     "type": "text",
-    "order": 95
+    "order": 105
   },
   "tile7.title": {
     "group": "tile7",
     "groupLabel": "라인업 타일 8",
     "label": "제목",
     "type": "text",
-    "order": 96
+    "order": 106
   },
   "tile7.desc": {
     "group": "tile7",
     "groupLabel": "라인업 타일 8",
     "label": "설명",
     "type": "text",
-    "order": 97
+    "order": 107
   },
   "pipeline.eyebrow": {
     "group": "pipeline",
     "groupLabel": "파이프라인",
     "label": "라벨",
     "type": "text",
-    "order": 98
+    "order": 108
   },
   "pipeline.title": {
     "group": "pipeline",
     "groupLabel": "파이프라인",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 99
+    "order": 109
   },
   "pipeline.lead": {
     "group": "pipeline",
     "groupLabel": "파이프라인",
     "label": "설명",
     "type": "text",
-    "order": 100
+    "order": 110
   },
   "pl0.img": {
     "group": "pl0",
     "groupLabel": "파이프라인 1",
     "label": "이미지",
     "type": "image",
-    "order": 101
+    "order": 111
   },
   "pl0.badge": {
     "group": "pl0",
     "groupLabel": "파이프라인 1",
     "label": "단계 뱃지",
     "type": "text",
-    "order": 102
+    "order": 112
   },
   "pl0.title": {
     "group": "pl0",
     "groupLabel": "파이프라인 1",
     "label": "제목",
     "type": "text",
-    "order": 103
+    "order": 113
   },
   "pl0.desc": {
     "group": "pl0",
     "groupLabel": "파이프라인 1",
     "label": "설명",
     "type": "text",
-    "order": 104
+    "order": 114
   },
   "pl0.stack": {
     "group": "pl0",
     "groupLabel": "파이프라인 1",
     "label": "스택(HTML 가능)",
     "type": "html",
-    "order": 105
+    "order": 115
   },
   "pl1.img": {
     "group": "pl1",
     "groupLabel": "파이프라인 2",
     "label": "이미지",
     "type": "image",
-    "order": 106
+    "order": 116
   },
   "pl1.badge": {
     "group": "pl1",
     "groupLabel": "파이프라인 2",
     "label": "단계 뱃지",
     "type": "text",
-    "order": 107
+    "order": 117
   },
   "pl1.title": {
     "group": "pl1",
     "groupLabel": "파이프라인 2",
     "label": "제목",
     "type": "text",
-    "order": 108
+    "order": 118
   },
   "pl1.desc": {
     "group": "pl1",
     "groupLabel": "파이프라인 2",
     "label": "설명",
     "type": "text",
-    "order": 109
+    "order": 119
   },
   "pl1.stack": {
     "group": "pl1",
     "groupLabel": "파이프라인 2",
     "label": "스택(HTML 가능)",
     "type": "html",
-    "order": 110
+    "order": 120
   },
   "pl2.img": {
     "group": "pl2",
     "groupLabel": "파이프라인 3",
     "label": "이미지",
     "type": "image",
-    "order": 111
+    "order": 121
   },
   "pl2.badge": {
     "group": "pl2",
     "groupLabel": "파이프라인 3",
     "label": "단계 뱃지",
     "type": "text",
-    "order": 112
+    "order": 122
   },
   "pl2.title": {
     "group": "pl2",
     "groupLabel": "파이프라인 3",
     "label": "제목",
     "type": "text",
-    "order": 113
+    "order": 123
   },
   "pl2.desc": {
     "group": "pl2",
     "groupLabel": "파이프라인 3",
     "label": "설명",
     "type": "text",
-    "order": 114
+    "order": 124
   },
   "pl2.stack": {
     "group": "pl2",
     "groupLabel": "파이프라인 3",
     "label": "스택(HTML 가능)",
     "type": "html",
-    "order": 115
+    "order": 125
   },
   "pl3.img": {
     "group": "pl3",
     "groupLabel": "파이프라인 4",
     "label": "이미지",
     "type": "image",
-    "order": 116
+    "order": 126
   },
   "pl3.badge": {
     "group": "pl3",
     "groupLabel": "파이프라인 4",
     "label": "단계 뱃지",
     "type": "text",
-    "order": 117
+    "order": 127
   },
   "pl3.title": {
     "group": "pl3",
     "groupLabel": "파이프라인 4",
     "label": "제목",
     "type": "text",
-    "order": 118
+    "order": 128
   },
   "pl3.desc": {
     "group": "pl3",
     "groupLabel": "파이프라인 4",
     "label": "설명",
     "type": "text",
-    "order": 119
+    "order": 129
   },
   "pl3.stack": {
     "group": "pl3",
     "groupLabel": "파이프라인 4",
     "label": "스택(HTML 가능)",
     "type": "html",
-    "order": 120
+    "order": 130
   },
   "pl4.img": {
     "group": "pl4",
     "groupLabel": "파이프라인 5",
     "label": "이미지",
     "type": "image",
-    "order": 121
+    "order": 131
   },
   "pl4.badge": {
     "group": "pl4",
     "groupLabel": "파이프라인 5",
     "label": "단계 뱃지",
     "type": "text",
-    "order": 122
+    "order": 132
   },
   "pl4.title": {
     "group": "pl4",
     "groupLabel": "파이프라인 5",
     "label": "제목",
     "type": "text",
-    "order": 123
+    "order": 133
   },
   "pl4.desc": {
     "group": "pl4",
     "groupLabel": "파이프라인 5",
     "label": "설명",
     "type": "text",
-    "order": 124
+    "order": 134
   },
   "pl4.stack": {
     "group": "pl4",
     "groupLabel": "파이프라인 5",
     "label": "스택(HTML 가능)",
     "type": "html",
-    "order": 125
+    "order": 135
   },
   "stats.eyebrow": {
     "group": "stats",
     "groupLabel": "실적·시장",
     "label": "라벨",
     "type": "text",
-    "order": 126
+    "order": 136
   },
   "stats.title": {
     "group": "stats",
     "groupLabel": "실적·시장",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 127
+    "order": 137
   },
   "stats.lead": {
     "group": "stats",
     "groupLabel": "실적·시장",
     "label": "설명",
+    "type": "textarea",
+    "order": 138
+  },
+  "stat0.label": {
+    "group": "stat0",
+    "groupLabel": "통계 1",
+    "label": "라벨",
     "type": "text",
-    "order": 128
+    "order": 139
+  },
+  "stat0.desc": {
+    "group": "stat0",
+    "groupLabel": "통계 1",
+    "label": "설명",
+    "type": "text",
+    "order": 140
+  },
+  "stat1.label": {
+    "group": "stat1",
+    "groupLabel": "통계 2",
+    "label": "라벨",
+    "type": "text",
+    "order": 141
+  },
+  "stat1.desc": {
+    "group": "stat1",
+    "groupLabel": "통계 2",
+    "label": "설명",
+    "type": "text",
+    "order": 142
+  },
+  "stat2.label": {
+    "group": "stat2",
+    "groupLabel": "통계 3",
+    "label": "라벨",
+    "type": "text",
+    "order": 143
+  },
+  "stat2.desc": {
+    "group": "stat2",
+    "groupLabel": "통계 3",
+    "label": "설명",
+    "type": "text",
+    "order": 144
+  },
+  "stat3.label": {
+    "group": "stat3",
+    "groupLabel": "통계 4",
+    "label": "라벨",
+    "type": "text",
+    "order": 145
+  },
+  "stat3.desc": {
+    "group": "stat3",
+    "groupLabel": "통계 4",
+    "label": "설명",
+    "type": "text",
+    "order": 146
   },
   "anniversary.title": {
     "group": "anniversary",
     "groupLabel": "브랜드 블록",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 129
+    "order": 147
   },
   "anniversary.body0": {
     "group": "anniversary",
     "groupLabel": "브랜드 블록",
     "label": "문단 1",
     "type": "textarea",
-    "order": 130
+    "order": 148
   },
   "roadmap.eyebrow": {
     "group": "roadmap",
     "groupLabel": "2026 로드맵",
     "label": "라벨",
     "type": "text",
-    "order": 131
+    "order": 149
   },
   "roadmap.title": {
     "group": "roadmap",
     "groupLabel": "2026 로드맵",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 132
+    "order": 150
   },
   "roadmap.lead": {
     "group": "roadmap",
     "groupLabel": "2026 로드맵",
     "label": "설명",
     "type": "text",
-    "order": 133
+    "order": 151
   },
   "news0.img": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "이미지",
     "type": "image",
-    "order": 134
+    "order": 152
   },
   "news0.badge": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "분기 뱃지",
     "type": "text",
-    "order": 135
+    "order": 153
   },
   "news0.tag": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "태그",
     "type": "text",
-    "order": 136
+    "order": 154
   },
   "news0.title": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "제목",
     "type": "text",
-    "order": 137
+    "order": 155
   },
   "news0.desc": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "설명",
     "type": "textarea",
-    "order": 138
+    "order": 156
   },
   "news0.author": {
     "group": "news0",
     "groupLabel": "로드맵 카드 1",
     "label": "작성자",
     "type": "text",
-    "order": 139
+    "order": 157
   },
   "news1.img": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "이미지",
     "type": "image",
-    "order": 140
+    "order": 158
   },
   "news1.badge": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "분기 뱃지",
     "type": "text",
-    "order": 141
+    "order": 159
   },
   "news1.tag": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "태그",
     "type": "text",
-    "order": 142
+    "order": 160
   },
   "news1.title": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "제목",
     "type": "text",
-    "order": 143
+    "order": 161
   },
   "news1.desc": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "설명",
     "type": "textarea",
-    "order": 144
+    "order": 162
   },
   "news1.author": {
     "group": "news1",
     "groupLabel": "로드맵 카드 2",
     "label": "작성자",
     "type": "text",
-    "order": 145
+    "order": 163
   },
   "news2.img": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "이미지",
     "type": "image",
-    "order": 146
+    "order": 164
   },
   "news2.badge": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "분기 뱃지",
     "type": "text",
-    "order": 147
+    "order": 165
   },
   "news2.tag": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "태그",
     "type": "text",
-    "order": 148
+    "order": 166
   },
   "news2.title": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "제목",
     "type": "text",
-    "order": 149
+    "order": 167
   },
   "news2.desc": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "설명",
     "type": "textarea",
-    "order": 150
+    "order": 168
   },
   "news2.author": {
     "group": "news2",
     "groupLabel": "로드맵 카드 3",
     "label": "작성자",
     "type": "text",
-    "order": 151
+    "order": 169
   },
   "news3.img": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "이미지",
     "type": "image",
-    "order": 152
+    "order": 170
   },
   "news3.badge": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "분기 뱃지",
     "type": "text",
-    "order": 153
+    "order": 171
   },
   "news3.tag": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "태그",
     "type": "text",
-    "order": 154
+    "order": 172
   },
   "news3.title": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "제목",
     "type": "text",
-    "order": 155
+    "order": 173
   },
   "news3.desc": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "설명",
     "type": "textarea",
-    "order": 156
+    "order": 174
   },
   "news3.author": {
     "group": "news3",
     "groupLabel": "로드맵 카드 4",
     "label": "작성자",
     "type": "text",
-    "order": 157
+    "order": 175
   },
   "identity.quote": {
     "group": "identity",
     "groupLabel": "브랜드 가치",
     "label": "인용문(HTML 가능)",
     "type": "html",
-    "order": 158
+    "order": 176
   },
   "identity.valDesc0": {
     "group": "identity",
     "groupLabel": "브랜드 가치",
     "label": "가치 1 설명",
     "type": "text",
-    "order": 159
+    "order": 177
   },
   "identity.valDesc1": {
     "group": "identity",
     "groupLabel": "브랜드 가치",
     "label": "가치 2 설명",
     "type": "text",
-    "order": 160
+    "order": 178
   },
   "identity.valDesc2": {
     "group": "identity",
     "groupLabel": "브랜드 가치",
     "label": "가치 3 설명",
     "type": "text",
-    "order": 161
+    "order": 179
   },
   "identity.valDesc3": {
     "group": "identity",
     "groupLabel": "브랜드 가치",
     "label": "가치 4 설명",
     "type": "text",
-    "order": 162
+    "order": 180
   },
   "promo.title": {
     "group": "promo",
     "groupLabel": "프로모 배너",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 163
+    "order": 181
   },
   "promo.body0": {
     "group": "promo",
     "groupLabel": "프로모 배너",
     "label": "문단 1",
     "type": "textarea",
-    "order": 164
+    "order": 182
   },
   "promo.btn0": {
     "group": "promo",
     "groupLabel": "프로모 배너",
     "label": "버튼 1",
     "type": "html",
-    "order": 165
+    "order": 183
   },
   "contact.eyebrow": {
     "group": "contact",
     "groupLabel": "문의(CTA)",
     "label": "라벨",
     "type": "text",
-    "order": 166
+    "order": 184
   },
   "contact.title": {
     "group": "contact",
     "groupLabel": "문의(CTA)",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 167
+    "order": 185
   },
   "contact.body": {
     "group": "contact",
     "groupLabel": "문의(CTA)",
     "label": "설명",
     "type": "textarea",
-    "order": 168
+    "order": 186
+  },
+  "track0.label": {
+    "group": "track0",
+    "groupLabel": "문의 트랙 1",
+    "label": "대상 라벨",
+    "type": "text",
+    "order": 187
+  },
+  "track0.title": {
+    "group": "track0",
+    "groupLabel": "문의 트랙 1",
+    "label": "제목",
+    "type": "text",
+    "order": 188
+  },
+  "track0.desc": {
+    "group": "track0",
+    "groupLabel": "문의 트랙 1",
+    "label": "설명",
+    "type": "text",
+    "order": 189
+  },
+  "track0.btn": {
+    "group": "track0",
+    "groupLabel": "문의 트랙 1",
+    "label": "버튼 문구",
+    "type": "text",
+    "order": 190
+  },
+  "track0.btnHref": {
+    "group": "track0",
+    "groupLabel": "문의 트랙 1",
+    "label": "버튼 링크 URL",
+    "type": "url",
+    "order": 191
+  },
+  "track1.label": {
+    "group": "track1",
+    "groupLabel": "문의 트랙 2",
+    "label": "대상 라벨",
+    "type": "text",
+    "order": 192
+  },
+  "track1.title": {
+    "group": "track1",
+    "groupLabel": "문의 트랙 2",
+    "label": "제목",
+    "type": "text",
+    "order": 193
+  },
+  "track1.desc": {
+    "group": "track1",
+    "groupLabel": "문의 트랙 2",
+    "label": "설명",
+    "type": "textarea",
+    "order": 194
+  },
+  "track1.btn": {
+    "group": "track1",
+    "groupLabel": "문의 트랙 2",
+    "label": "버튼 문구",
+    "type": "text",
+    "order": 195
+  },
+  "track1.btnHref": {
+    "group": "track1",
+    "groupLabel": "문의 트랙 2",
+    "label": "버튼 링크 URL",
+    "type": "url",
+    "order": 196
+  },
+  "track2.label": {
+    "group": "track2",
+    "groupLabel": "문의 트랙 3",
+    "label": "대상 라벨",
+    "type": "text",
+    "order": 197
+  },
+  "track2.title": {
+    "group": "track2",
+    "groupLabel": "문의 트랙 3",
+    "label": "제목",
+    "type": "text",
+    "order": 198
+  },
+  "track2.desc": {
+    "group": "track2",
+    "groupLabel": "문의 트랙 3",
+    "label": "설명",
+    "type": "text",
+    "order": 199
+  },
+  "track2.btn": {
+    "group": "track2",
+    "groupLabel": "문의 트랙 3",
+    "label": "버튼 문구",
+    "type": "text",
+    "order": 200
+  },
+  "track2.btnHref": {
+    "group": "track2",
+    "groupLabel": "문의 트랙 3",
+    "label": "버튼 링크 URL",
+    "type": "url",
+    "order": 201
   },
   "contact.btn1": {
     "group": "contact",
     "groupLabel": "문의(CTA)",
     "label": "버튼1",
     "type": "html",
-    "order": 169
+    "order": 202
+  },
+  "contact.btn1Href": {
+    "group": "contact",
+    "groupLabel": "문의(CTA)",
+    "label": "버튼1 링크 URL",
+    "type": "url",
+    "order": 203
   },
   "contact.btn2": {
     "group": "contact",
     "groupLabel": "문의(CTA)",
     "label": "버튼2",
     "type": "text",
-    "order": 170
+    "order": 204
+  },
+  "contact.btn2Href": {
+    "group": "contact",
+    "groupLabel": "문의(CTA)",
+    "label": "버튼2 링크 URL",
+    "type": "url",
+    "order": 205
   },
   "portfolio.eyebrow": {
     "group": "portfolio",
     "groupLabel": "포트폴리오",
     "label": "라벨",
     "type": "text",
-    "order": 171
+    "order": 206
   },
   "portfolio.title": {
     "group": "portfolio",
     "groupLabel": "포트폴리오",
     "label": "제목(HTML 가능)",
     "type": "html",
-    "order": 172
+    "order": 207
   },
   "portfolio.lead": {
     "group": "portfolio",
     "groupLabel": "포트폴리오",
     "label": "설명",
     "type": "textarea",
-    "order": 173
+    "order": 208
   },
   "pf0.img": {
     "group": "pf0",
     "groupLabel": "포트폴리오 1",
     "label": "이미지",
     "type": "image",
-    "order": 174
+    "order": 209
+  },
+  "pf0.tag": {
+    "group": "pf0",
+    "groupLabel": "포트폴리오 1",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 210
   },
   "pf0.title": {
     "group": "pf0",
     "groupLabel": "포트폴리오 1",
     "label": "제목",
     "type": "text",
-    "order": 175
+    "order": 211
   },
   "pf0.desc": {
     "group": "pf0",
     "groupLabel": "포트폴리오 1",
     "label": "설명",
     "type": "text",
-    "order": 176
+    "order": 212
   },
   "pf0.href": {
     "group": "pf0",
     "groupLabel": "포트폴리오 1",
     "label": "링크 URL",
     "type": "url",
-    "order": 177
+    "order": 213
   },
   "pf1.img": {
     "group": "pf1",
     "groupLabel": "포트폴리오 2",
     "label": "이미지",
     "type": "image",
-    "order": 178
+    "order": 214
+  },
+  "pf1.tag": {
+    "group": "pf1",
+    "groupLabel": "포트폴리오 2",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 215
   },
   "pf1.title": {
     "group": "pf1",
     "groupLabel": "포트폴리오 2",
     "label": "제목",
-    "type": "html",
-    "order": 179
+    "type": "text",
+    "order": 216
   },
   "pf1.desc": {
     "group": "pf1",
     "groupLabel": "포트폴리오 2",
     "label": "설명",
     "type": "text",
-    "order": 180
+    "order": 217
   },
   "pf1.href": {
     "group": "pf1",
     "groupLabel": "포트폴리오 2",
     "label": "링크 URL",
     "type": "url",
-    "order": 181
+    "order": 218
   },
   "pf2.img": {
     "group": "pf2",
     "groupLabel": "포트폴리오 3",
     "label": "이미지",
     "type": "image",
-    "order": 182
+    "order": 219
+  },
+  "pf2.tag": {
+    "group": "pf2",
+    "groupLabel": "포트폴리오 3",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 220
   },
   "pf2.title": {
     "group": "pf2",
     "groupLabel": "포트폴리오 3",
     "label": "제목",
     "type": "text",
-    "order": 183
+    "order": 221
   },
   "pf2.desc": {
     "group": "pf2",
     "groupLabel": "포트폴리오 3",
     "label": "설명",
     "type": "text",
-    "order": 184
+    "order": 222
   },
   "pf2.href": {
     "group": "pf2",
     "groupLabel": "포트폴리오 3",
     "label": "링크 URL",
     "type": "url",
-    "order": 185
+    "order": 223
   },
   "pf3.img": {
     "group": "pf3",
     "groupLabel": "포트폴리오 4",
     "label": "이미지",
     "type": "image",
-    "order": 186
+    "order": 224
+  },
+  "pf3.tag": {
+    "group": "pf3",
+    "groupLabel": "포트폴리오 4",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 225
   },
   "pf3.title": {
     "group": "pf3",
     "groupLabel": "포트폴리오 4",
     "label": "제목",
     "type": "text",
-    "order": 187
+    "order": 226
   },
   "pf3.desc": {
     "group": "pf3",
     "groupLabel": "포트폴리오 4",
     "label": "설명",
     "type": "text",
-    "order": 188
+    "order": 227
   },
   "pf3.href": {
     "group": "pf3",
     "groupLabel": "포트폴리오 4",
     "label": "링크 URL",
     "type": "url",
-    "order": 189
+    "order": 228
   },
   "pf4.img": {
     "group": "pf4",
     "groupLabel": "포트폴리오 5",
     "label": "이미지",
     "type": "image",
-    "order": 190
+    "order": 229
+  },
+  "pf4.tag": {
+    "group": "pf4",
+    "groupLabel": "포트폴리오 5",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 230
   },
   "pf4.title": {
     "group": "pf4",
     "groupLabel": "포트폴리오 5",
     "label": "제목",
     "type": "text",
-    "order": 191
+    "order": 231
   },
   "pf4.desc": {
     "group": "pf4",
     "groupLabel": "포트폴리오 5",
     "label": "설명",
     "type": "text",
-    "order": 192
+    "order": 232
   },
   "pf4.href": {
     "group": "pf4",
     "groupLabel": "포트폴리오 5",
     "label": "링크 URL",
     "type": "url",
-    "order": 193
+    "order": 233
   },
   "pf5.img": {
     "group": "pf5",
     "groupLabel": "포트폴리오 6",
     "label": "이미지",
     "type": "image",
-    "order": 194
+    "order": 234
+  },
+  "pf5.tag": {
+    "group": "pf5",
+    "groupLabel": "포트폴리오 6",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 235
   },
   "pf5.title": {
     "group": "pf5",
     "groupLabel": "포트폴리오 6",
     "label": "제목",
     "type": "text",
-    "order": 195
+    "order": 236
   },
   "pf5.desc": {
     "group": "pf5",
     "groupLabel": "포트폴리오 6",
     "label": "설명",
     "type": "text",
-    "order": 196
+    "order": 237
   },
   "pf5.href": {
     "group": "pf5",
     "groupLabel": "포트폴리오 6",
     "label": "링크 URL",
     "type": "url",
-    "order": 197
+    "order": 238
   },
   "pf6.img": {
     "group": "pf6",
     "groupLabel": "포트폴리오 7",
     "label": "이미지",
     "type": "image",
-    "order": 198
+    "order": 239
+  },
+  "pf6.tag": {
+    "group": "pf6",
+    "groupLabel": "포트폴리오 7",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 240
   },
   "pf6.title": {
     "group": "pf6",
     "groupLabel": "포트폴리오 7",
     "label": "제목",
     "type": "text",
-    "order": 199
+    "order": 241
   },
   "pf6.desc": {
     "group": "pf6",
     "groupLabel": "포트폴리오 7",
     "label": "설명",
     "type": "text",
-    "order": 200
+    "order": 242
   },
   "pf6.href": {
     "group": "pf6",
     "groupLabel": "포트폴리오 7",
     "label": "링크 URL",
     "type": "url",
-    "order": 201
+    "order": 243
   },
   "pf7.img": {
     "group": "pf7",
     "groupLabel": "포트폴리오 8",
     "label": "이미지",
     "type": "image",
-    "order": 202
+    "order": 244
+  },
+  "pf7.tag": {
+    "group": "pf7",
+    "groupLabel": "포트폴리오 8",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 245
   },
   "pf7.title": {
     "group": "pf7",
     "groupLabel": "포트폴리오 8",
     "label": "제목",
     "type": "text",
-    "order": 203
+    "order": 246
   },
   "pf7.desc": {
     "group": "pf7",
     "groupLabel": "포트폴리오 8",
     "label": "설명",
     "type": "text",
-    "order": 204
+    "order": 247
   },
   "pf7.href": {
     "group": "pf7",
     "groupLabel": "포트폴리오 8",
     "label": "링크 URL",
     "type": "url",
-    "order": 205
+    "order": 248
   },
   "pf8.img": {
     "group": "pf8",
     "groupLabel": "포트폴리오 9",
     "label": "이미지",
     "type": "image",
-    "order": 206
+    "order": 249
+  },
+  "pf8.tag": {
+    "group": "pf8",
+    "groupLabel": "포트폴리오 9",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 250
   },
   "pf8.title": {
     "group": "pf8",
     "groupLabel": "포트폴리오 9",
     "label": "제목",
     "type": "text",
-    "order": 207
+    "order": 251
   },
   "pf8.desc": {
     "group": "pf8",
     "groupLabel": "포트폴리오 9",
     "label": "설명",
     "type": "text",
-    "order": 208
+    "order": 252
   },
   "pf8.href": {
     "group": "pf8",
     "groupLabel": "포트폴리오 9",
     "label": "링크 URL",
     "type": "url",
-    "order": 209
+    "order": 253
   },
   "pf9.img": {
     "group": "pf9",
     "groupLabel": "포트폴리오 10",
     "label": "이미지",
     "type": "image",
-    "order": 210
+    "order": 254
+  },
+  "pf9.tag": {
+    "group": "pf9",
+    "groupLabel": "포트폴리오 10",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 255
   },
   "pf9.title": {
     "group": "pf9",
     "groupLabel": "포트폴리오 10",
     "label": "제목",
     "type": "text",
-    "order": 211
+    "order": 256
   },
   "pf9.desc": {
     "group": "pf9",
     "groupLabel": "포트폴리오 10",
     "label": "설명",
     "type": "text",
-    "order": 212
+    "order": 257
   },
   "pf9.href": {
     "group": "pf9",
     "groupLabel": "포트폴리오 10",
     "label": "링크 URL",
     "type": "url",
-    "order": 213
+    "order": 258
   },
   "pf10.img": {
     "group": "pf10",
     "groupLabel": "포트폴리오 11",
     "label": "이미지",
     "type": "image",
-    "order": 214
+    "order": 259
+  },
+  "pf10.tag": {
+    "group": "pf10",
+    "groupLabel": "포트폴리오 11",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 260
   },
   "pf10.title": {
     "group": "pf10",
     "groupLabel": "포트폴리오 11",
     "label": "제목",
     "type": "text",
-    "order": 215
+    "order": 261
   },
   "pf10.desc": {
     "group": "pf10",
     "groupLabel": "포트폴리오 11",
     "label": "설명",
     "type": "text",
-    "order": 216
+    "order": 262
   },
   "pf10.href": {
     "group": "pf10",
     "groupLabel": "포트폴리오 11",
     "label": "링크 URL",
     "type": "url",
-    "order": 217
+    "order": 263
   },
   "pf11.img": {
     "group": "pf11",
     "groupLabel": "포트폴리오 12",
     "label": "이미지",
     "type": "image",
-    "order": 218
+    "order": 264
+  },
+  "pf11.tag": {
+    "group": "pf11",
+    "groupLabel": "포트폴리오 12",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 265
   },
   "pf11.title": {
     "group": "pf11",
     "groupLabel": "포트폴리오 12",
     "label": "제목",
     "type": "text",
-    "order": 219
+    "order": 266
   },
   "pf11.desc": {
     "group": "pf11",
     "groupLabel": "포트폴리오 12",
     "label": "설명",
     "type": "text",
-    "order": 220
+    "order": 267
   },
   "pf11.href": {
     "group": "pf11",
     "groupLabel": "포트폴리오 12",
     "label": "링크 URL",
     "type": "url",
-    "order": 221
+    "order": 268
   },
   "pf12.img": {
     "group": "pf12",
     "groupLabel": "포트폴리오 13",
     "label": "이미지",
     "type": "image",
-    "order": 222
+    "order": 269
+  },
+  "pf12.tag": {
+    "group": "pf12",
+    "groupLabel": "포트폴리오 13",
+    "label": "카테고리 뱃지",
+    "type": "text",
+    "order": 270
   },
   "pf12.title": {
     "group": "pf12",
     "groupLabel": "포트폴리오 13",
     "label": "제목",
     "type": "text",
-    "order": 223
+    "order": 271
   },
   "pf12.desc": {
     "group": "pf12",
     "groupLabel": "포트폴리오 13",
     "label": "설명",
     "type": "text",
-    "order": 224
+    "order": 272
   },
   "pf12.href": {
     "group": "pf12",
     "groupLabel": "포트폴리오 13",
     "label": "링크 URL",
     "type": "url",
-    "order": 225
-  },
-  "pf13.img": {
-    "group": "pf13",
-    "groupLabel": "포트폴리오 14",
-    "label": "이미지",
-    "type": "image",
-    "order": 226
-  },
-  "pf13.title": {
-    "group": "pf13",
-    "groupLabel": "포트폴리오 14",
-    "label": "제목",
-    "type": "text",
-    "order": 227
-  },
-  "pf13.desc": {
-    "group": "pf13",
-    "groupLabel": "포트폴리오 14",
-    "label": "설명",
-    "type": "text",
-    "order": 228
-  },
-  "pf13.href": {
-    "group": "pf13",
-    "groupLabel": "포트폴리오 14",
-    "label": "링크 URL",
-    "type": "url",
-    "order": 229
-  },
-  "pf14.img": {
-    "group": "pf14",
-    "groupLabel": "포트폴리오 15",
-    "label": "이미지",
-    "type": "image",
-    "order": 230
-  },
-  "pf14.title": {
-    "group": "pf14",
-    "groupLabel": "포트폴리오 15",
-    "label": "제목",
-    "type": "text",
-    "order": 231
-  },
-  "pf14.desc": {
-    "group": "pf14",
-    "groupLabel": "포트폴리오 15",
-    "label": "설명",
-    "type": "text",
-    "order": 232
-  },
-  "pf14.href": {
-    "group": "pf14",
-    "groupLabel": "포트폴리오 15",
-    "label": "링크 URL",
-    "type": "url",
-    "order": 233
-  },
-  "pf15.img": {
-    "group": "pf15",
-    "groupLabel": "포트폴리오 16",
-    "label": "이미지",
-    "type": "image",
-    "order": 234
-  },
-  "pf15.title": {
-    "group": "pf15",
-    "groupLabel": "포트폴리오 16",
-    "label": "제목",
-    "type": "text",
-    "order": 235
-  },
-  "pf15.desc": {
-    "group": "pf15",
-    "groupLabel": "포트폴리오 16",
-    "label": "설명",
-    "type": "text",
-    "order": 236
+    "order": 273
   },
   "footer.brandKo": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "브랜드 부제",
     "type": "text",
-    "order": 237
+    "order": 274
   },
   "footer.col0_title": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 1 제목",
     "type": "text",
-    "order": 238
+    "order": 275
   },
   "footer.col0_link0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 1 링크 1",
     "type": "text",
-    "order": 239
+    "order": 276
   },
   "footer.col0_link1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 1 링크 2",
     "type": "text",
-    "order": 240
+    "order": 277
   },
   "footer.col0_link2": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 1 링크 3",
     "type": "text",
-    "order": 241
+    "order": 278
   },
   "footer.col0_link3": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 1 링크 4",
     "type": "text",
-    "order": 242
+    "order": 279
   },
   "footer.col1_title": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 2 제목",
     "type": "text",
-    "order": 243
+    "order": 280
   },
   "footer.col1_link0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 2 링크 1",
     "type": "text",
-    "order": 244
+    "order": 281
   },
   "footer.col1_link1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 2 링크 2",
     "type": "text",
-    "order": 245
+    "order": 282
   },
   "footer.col1_link2": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 2 링크 3",
     "type": "text",
-    "order": 246
+    "order": 283
   },
   "footer.col1_link3": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 2 링크 4",
     "type": "text",
-    "order": 247
+    "order": 284
   },
   "footer.col2_title": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 제목",
     "type": "text",
-    "order": 248
+    "order": 285
   },
   "footer.col2_link0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 링크 1",
     "type": "text",
-    "order": 249
+    "order": 286
   },
   "footer.col2_link1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 링크 2",
     "type": "text",
-    "order": 250
+    "order": 287
   },
   "footer.col2_link2": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 링크 3",
     "type": "text",
-    "order": 251
+    "order": 288
   },
   "footer.col2_link3": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 링크 4",
     "type": "text",
-    "order": 252
+    "order": 289
   },
   "footer.col2_link4": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 3 링크 5",
     "type": "text",
-    "order": 253
+    "order": 290
   },
   "footer.col3_title": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 4 제목",
     "type": "text",
-    "order": 254
+    "order": 291
   },
   "footer.col3_link0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 4 링크 1",
     "type": "text",
-    "order": 255
+    "order": 292
   },
   "footer.col3_link1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 4 링크 2",
     "type": "text",
-    "order": 256
+    "order": 293
   },
   "footer.col3_link2": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 4 링크 3",
     "type": "text",
-    "order": 257
+    "order": 294
   },
   "footer.col3_link3": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 4 링크 4",
     "type": "text",
-    "order": 258
+    "order": 295
   },
   "footer.col4_title": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 5 제목",
     "type": "text",
-    "order": 259
+    "order": 296
   },
   "footer.col4_link0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 5 링크 1",
     "type": "text",
-    "order": 260
+    "order": 297
   },
   "footer.col4_link1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 5 링크 2",
     "type": "text",
-    "order": 261
+    "order": 298
   },
   "footer.col4_link2": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 5 링크 3",
     "type": "text",
-    "order": 262
+    "order": 299
   },
   "footer.col4_link3": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "컬럼 5 링크 4",
     "type": "text",
-    "order": 263
+    "order": 300
   },
   "footer.bottom0": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "하단 문구 1",
     "type": "html",
-    "order": 264
+    "order": 301
   },
   "footer.bottom1": {
     "group": "footer",
     "groupLabel": "푸터",
     "label": "하단 문구 2",
     "type": "html",
-    "order": 265
+    "order": 302
   },
   "theme.brand": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "브랜드 메인 색상",
     "type": "color",
-    "order": 266
+    "order": 303
   },
   "theme.cyan": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "보조(시안) 색상",
     "type": "color",
-    "order": 267
+    "order": 304
   },
   "theme.ink": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "기본 텍스트 색상",
     "type": "color",
-    "order": 268
+    "order": 305
   },
   "theme.headingFont": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "제목 폰트",
     "type": "text",
-    "order": 269
+    "order": 306
   },
   "theme.bodyFont": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "본문 폰트",
     "type": "text",
-    "order": 270
+    "order": 307
   },
   "theme.scale": {
     "group": "theme",
     "groupLabel": "타이포그래피 · 색상",
     "label": "글자 크기 배율(0.9~1.2)",
     "type": "text",
-    "order": 271
+    "order": 308
   }
 }

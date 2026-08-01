@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8" >
 <meta name="viewport" content="width=device-width,initial-scale=1" >
-<title>PapasCompany — 세상의 모든이야기를 기억하세요...</title>
-<meta name="description" content="파파스컴퍼니 — 사람의 이야기를 기록하고, 출판하고, POD솔루션을 보급합니다. AI 자서전 '나의이야기', POD 통합솔루션, Storywork Editor, 전시·공간 콘텐츠." >
+<title>(주)파파스컴퍼니 — 2007년부터, 세상의 모든 이야기를 기록하고 출판합니다</title>
+<meta name="description" content="파파스컴퍼니 — 2007년 대한민국 1세대 POD 출판에서 시작해, AI로 사람의 이야기를 기록·출판·보존합니다. AI 자서전 '나의이야기', POD 통합 솔루션, Storywork Editor, Storige 포토북, 전시·공간 콘텐츠." >
+<link rel="canonical" href="https://papascompany.co.kr/" >
+<meta property="og:type" content="website" >
+<meta property="og:site_name" content="PAPAS COMPANY" >
+<meta property="og:title" content="(주)파파스컴퍼니 — 2007년부터, 세상의 모든 이야기를 기록하고 출판합니다" >
+<meta property="og:description" content="2007년 대한민국 1세대 POD 출판에서 시작해, AI로 사람의 이야기를 기록·출판·보존합니다. AI 자서전 · POD 통합 솔루션 · Storywork Editor · 전시 콘텐츠." >
+<meta property="og:url" content="https://papascompany.co.kr/" >
+<meta property="og:image" content="https://papascompany.co.kr/img/sol_card0-img.webp" >
+<meta name="twitter:card" content="summary_large_image" >
 
 <!-- Pretendard Variable (CDN) with system font fallback -->
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" >
@@ -171,6 +179,19 @@ img{display:block;max-width:100%;height:auto}
   max-width:580px;margin:0 0 36px;line-height:1.7;font-weight:400;
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ============== HERITAGE STRIP ============== */
+.heritage-wrap{background:var(--paper);padding:40px 0 0}
+.heritage-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--divider);border:1px solid var(--divider);
+  border-radius:20px;overflow:hidden;box-shadow:var(--sh-1);
+}
+.h-item{background:#fff;padding:24px 26px}
+.h-item strong{display:block;font-size:21px;font-weight:600;letter-spacing:-0.025em;color:var(--ink);line-height:1.2}
+.h-item span{display:block;margin-top:8px;font-size:12.5px;color:var(--gray);line-height:1.55}
+@media(max-width:880px){.heritage-strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.heritage-strip{grid-template-columns:1fr 1fr}.h-item{padding:18px 18px}.h-item strong{font-size:17px}}
 
 /* ============== THUMB TRAY (PS-style scroll thumbs) ============== */
 .thumb-tray-wrap{background:var(--paper);border-bottom:1px solid var(--divider);position:relative}
@@ -480,6 +501,17 @@ section.editorial{padding:96px 0}
 .cta-block h3 strong{font-weight:600}
 .cta-block p{color:rgba(255,255,255,0.7);max-width:520px;margin:0 auto 32px;font-size:15px;line-height:1.7}
 .cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.cta-tracks{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.14);
+  border-radius:20px;overflow:hidden;margin:0 auto 32px;max-width:960px;text-align:left;
+}
+.cta-track{background:rgba(255,255,255,0.05);padding:26px 26px 28px;display:flex;flex-direction:column}
+.cta-track .t-label{font-size:12px;color:var(--link-rest-dark);font-weight:600;margin-bottom:10px;letter-spacing:-0.005em}
+.cta-track h4{margin:0 0 8px;font-size:17px;font-weight:600;color:#fff;letter-spacing:-0.02em}
+.cta-block .cta-track p{margin:0 0 18px;font-size:13px;color:rgba(255,255,255,0.65);line-height:1.65;max-width:none;flex:1}
+.cta-track .btn{align-self:flex-start;font-size:13px;padding:9px 18px}
+@media(max-width:880px){.cta-tracks{grid-template-columns:1fr}}
 
 /* ============== FOOTER (Papas Blue anchor) ============== */
 .footer{background:var(--papas);color:#fff;padding:56px 0 36px}
@@ -628,8 +660,8 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
     <a href="#stats" data-k="nav.link2">실적</a>
     <a href="#roadmap" data-k="nav.link3">로드맵</a>
     <a href="#identity" data-k="nav.link4">브랜드</a>
-    <a href="#contact" data-k="nav.link5">문의</a>
-    <a href="#portfolio" data-k="nav.link6">포트폴리오</a>
+    <a href="#portfolio" data-k="nav.link5">포트폴리오</a>
+    <a href="#contact" data-k="nav.link6">문의</a>
   </div>
   <div class="nav-actions">
     <button class="nav-search" aria-label="검색">
@@ -650,8 +682,8 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
   <a href="#stats" data-k="nav.link2">실적</a>
   <a href="#roadmap" data-k="nav.link3">로드맵</a>
   <a href="#identity" data-k="nav.link4">브랜드</a>
-  <a href="#contact" data-k="nav.link5">문의</a>
-  <a href="#portfolio" data-k="nav.link6">포트폴리오</a>
+  <a href="#portfolio" data-k="nav.link5">포트폴리오</a>
+  <a href="#contact" data-k="nav.link6">문의</a>
   <button class="btn btn-primary mobile-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">문의하기</button>
 </div>
 
@@ -663,16 +695,16 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
   </div>
   <div class="hero-inner">
     <div class="hero-eyebrow" data-k="hero.eyebrow"><span class="pulse"></span>
-      Papas Company · IP × Memoir × Print Tech</div>
+      Since 2007 · 대한민국 1세대 POD · AI Story Tech</div>
     <h1 data-k="hero.title">기억은 사라지지만<br>
       이야기는 <strong>남습니다.</strong>
-      <span class="en-tag">Memory fades — but story stays. Papas builds the engines that turn human memory into legacy.</span></h1>
-    <p class="hero-sub" data-k="hero.sub">파파스컴퍼니는 사람의 이야기를 기록하고, 출판하고, POD솔루션을 보급하는 컴퍼니입니다.
-      AI 자서전 엔진, POD 통합 솔루션, Storywork Editor, 그리고 전시·공간 콘텐츠를 하나의 흐름으로 연결합니다.</p>
+      <span class="en-tag">Since 2007 — one million stories in print. Papas turns human memory into legacy, now with AI.</span></h1>
+    <p class="hero-sub" data-k="hero.sub">파파스컴퍼니는 2007년 대한민국 첫 주문형 출판(POD)에서 시작해, 지금까지 100만 권의 이야기를 책으로 만들어 왔습니다.
+      이제 AI 인터뷰·자동 편집·주문형 인쇄를 하나의 파이프라인으로 묶어, 누구나 자신의 이야기를 기록하고 출판하고 남길 수 있게 만듭니다.</p>
     <div class="hero-actions">
-      <button class="btn btn-primary" onclick="document.getElementById('solutions').scrollIntoView({behavior:'smooth'})" data-k="hero.btn1">솔루션 살펴보기
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></button>
-      <button class="btn btn-ghost-dark" onclick="document.getElementById('story-intro').scrollIntoView({behavior:'smooth'})" data-k="hero.btn2">회사 소개</button>
+      <a class="btn btn-primary" href="https://storige.co.kr" target="_blank" rel="noopener noreferrer" data-k="hero.btn1" data-href-k="hero.btn1Href">내 이야기, 책으로 만들기
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
+      <a class="btn btn-ghost-dark" href="#contact" data-k="hero.btn2" data-href-k="hero.btn2Href">솔루션 도입 문의</a>
     </div>
   </div>
 </section>
@@ -715,19 +747,32 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
   </div>
 </div>
 
+<!-- ============== HERITAGE STRIP ============== -->
+<div class="heritage-wrap" id="heritage">
+  <div class="container">
+    <div class="heritage-strip reveal">
+      <div class="h-item"><strong data-k="heritage.num0">Since 2007</strong><span data-k="heritage.label0">대한민국 1세대 주문형 출판(POD) 기업</span></div>
+      <div class="h-item"><strong data-k="heritage.num1">100만 권+</strong><span data-k="heritage.label1">지금까지 책으로 만든 사람들의 이야기</span></div>
+      <div class="h-item"><strong data-k="heritage.num2">15+ 프로덕트</strong><span data-k="heritage.label2">직접 기획·개발해 운영 중인 서비스</span></div>
+      <div class="h-item"><strong data-k="heritage.num3">특허·자체 인프라</strong><span data-k="heritage.label3">콘티제네레이터 특허 · 인쇄 제조부터 배송까지 수직계열화</span></div>
+    </div>
+  </div>
+</div>
+
 <!-- ============== STORY INTRO (PS5-intro style) ============== -->
 <section class="editorial" id="story-intro">
   <div class="container">
     <div class="intro-block">
       <div class="copy reveal">
         <div class="section-eyebrow" data-k="story.eyebrow">파파스컴퍼니 소개</div>
-        <h2 data-k="story.title">사람의 이야기를<br>기술로 <strong>이어 갑니다.</strong></h2>
-        <p class="lead-sub" data-k="story.leadSub">Memoir × IP × Print Technology Studio</p>
+        <h2 data-k="story.title">이야기를 지키는 일을<br>19년째 <strong>하고 있습니다.</strong></h2>
+        <p class="lead-sub" data-k="story.leadSub">Since 2007 · Print × AI Story Technology</p>
         <p data-k="story.body">시간이 지나면 가장 먼저 잊히는 것은 평범한 일상입니다.
-          파파스컴퍼니는 사라질 이야기를 기록하고, 출판하고, 공간으로 펼치는
-          IP 콘텐츠 컴퍼니입니다. 하나의 인터뷰가 한 권의 자서전이 되고,
-          한 권의 자서전이 전시와 공간으로 확장되는 흐름을 자체 기술로 운영합니다.</p>
-        <button class="btn btn-primary" onclick="document.getElementById('solutions').scrollIntoView({behavior:'smooth'})" data-k="story.btn">자세히 보기
+          우리는 2007년 대한민국 첫 POD 출판으로 이 일을 시작해, 포토북·자서전·에세이로
+          100만 권의 평범하고 소중한 이야기를 책으로 지켜 왔습니다.
+          이제 AI가 인터뷰하고, 편집하고, 한 권씩 인쇄하는 파이프라인을 직접 만들어
+          기록의 문턱을 없앱니다. 기록된 이야기는 책이 되고, 전시가 되고, 다음 세대의 유산이 됩니다.</p>
+        <button class="btn btn-primary" onclick="document.getElementById('solutions').scrollIntoView({behavior:'smooth'})" data-k="story.btn">파파스의 솔루션 보기
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></button>
       </div>
       <div class="intro-image reveal bg-pod"><div class="card-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"></path><path d="M8 7h8M8 11h8M8 15h5"></path></svg><span class="markwm">PAPAS</span></div><img src="https://picsum.photos/seed/papas-09/1400/875" alt="기억과 이야기" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="story.img">
@@ -827,7 +872,7 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
         <div class="section-eyebrow" data-k="lineup.eyebrow">Product Lineup</div>
         <h2 class="section-title" data-k="lineup.title">파파스의 <strong>제품 라인업</strong>을 만나보세요</h2>
       </div>
-      <p class="section-lead" data-k="lineup.lead">Printabel POD Studio 솔루션 4종과 POD 통합 AI 솔루션의 5개 서브 제품을 한눈에 살펴봅니다.</p>
+      <p class="section-lead" data-k="lineup.lead">Printable POD Studio 솔루션 4종과 POD 통합 AI 솔루션의 5개 서브 제품을 한눈에 살펴봅니다.</p>
     </div>
 
     <div class="lineup-tabs reveal">
@@ -960,32 +1005,32 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
   <div class="container">
     <div class="section-head-row reveal">
       <div>
-        <div class="section-eyebrow" data-k="stats.eyebrow">Metrics</div>
-        <h2 class="section-title" data-k="stats.title">숫자로 보는<br>파파스의 <strong>임팩트.</strong></h2>
+        <div class="section-eyebrow" data-k="stats.eyebrow">Track Record</div>
+        <h2 class="section-title" data-k="stats.title">약속이 아니라<br>걸어온 <strong>길입니다.</strong></h2>
       </div>
-      <p class="section-lead" data-k="stats.lead">전통적 자서전 제작 대비 비용·기간을 줄이고, 시니어 IP 시장의 성장을 직접 만듭니다.</p>
+      <p class="section-lead" data-k="stats.lead">2007년 대한민국 첫 POD 출판부터 지금의 AI 스토리 파이프라인까지 — 파파스가 쌓아 온 기록과, 우리가 향하는 시장입니다.</p>
     </div>
 
     <div class="stats reveal-stagger">
       <div class="stat">
-        <div class="stat-label">Cost Down</div>
-        <div class="stat-num"><span class="count" data-target="70">0</span><span class="unit">% ↓</span></div>
-        <div class="stat-desc">기존 자서전 제작 대비 비용 절감</div>
+        <div class="stat-label" data-k="stat0.label">Heritage</div>
+        <div class="stat-num"><span class="count" data-target="19">0</span><span class="unit">년</span></div>
+        <div class="stat-desc" data-k="stat0.desc">2007년 대한민국 1세대 POD 출판부터</div>
       </div>
       <div class="stat">
-        <div class="stat-label">Faster</div>
-        <div class="stat-num"><span class="count" data-target="50">0</span><span class="unit">% ↓</span></div>
-        <div class="stat-desc">기획-출판 기간 단축</div>
+        <div class="stat-label" data-k="stat1.label">Stories Printed</div>
+        <div class="stat-num"><span class="count" data-target="100">0</span><span class="unit">만 권+</span></div>
+        <div class="stat-desc" data-k="stat1.desc">지금까지 책으로 만든 이야기</div>
       </div>
       <div class="stat">
-        <div class="stat-label">2026 Revenue</div>
-        <div class="stat-num"><span class="count" data-target="25">0</span><span class="unit">억 원</span></div>
-        <div class="stat-desc">2026 매출 목표</div>
+        <div class="stat-label" data-k="stat2.label">Products</div>
+        <div class="stat-num"><span class="count" data-target="15">0</span><span class="unit">개+</span></div>
+        <div class="stat-desc" data-k="stat2.desc">직접 기획·개발·운영하는 서비스</div>
       </div>
       <div class="stat">
-        <div class="stat-label">Market Size</div>
+        <div class="stat-label" data-k="stat3.label">Market Size</div>
         <div class="stat-num"><span class="count" data-target="1.2" data-decimal="1">0</span><span class="unit">조 원</span></div>
-        <div class="stat-desc">글로벌 시니어 플랫폼 시장</div>
+        <div class="stat-desc" data-k="stat3.desc">글로벌 시니어 플랫폼 시장</div>
       </div>
     </div>
 
@@ -1036,10 +1081,11 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
           <span class="small">Stories+Storage "Storige"<br> 이야기를 저장하는...</span>
         </div>
         <div class="anni-text">
-          <h3 data-k="anniversary.title">한 사람의 이야기를<br><strong>한 권, 한 공간으로 잇습니다.</strong></h3>
-          <p data-k="anniversary.body0">파파스컴퍼니는 인터뷰 한 번에서 시작해 책·전시·공간으로 확장되는
-            모든 단계를 자체 기술로 운영하는 IP 스튜디오입니다. AI 인터뷰 엔진,
-            인쇄 자동화 스택, 저작 엔진, 전시 큐레이션이 하나의 흐름 안에 묶여 있습니다.</p>
+          <h3 data-k="anniversary.title">이야기를 저장하는 곳,<br><strong>스토리지(Storige)를 만듭니다.</strong></h3>
+          <p data-k="anniversary.body0">Stories + Storage. 파파스컴퍼니는 2007년부터 Jumbo·점보키즈·스튜디오북으로
+            가족의 기억을 책으로 만들어 온 POD 브랜드를 '스토리지'라는 하나의 이름으로 잇고 있습니다.
+            AI 인터뷰 엔진, 인쇄 자동화 스택, 저작 엔진, 전시 큐레이션이 하나의 흐름 안에서
+            한 사람의 이야기를 한 권으로, 한 공간으로 확장합니다.</p>
           <div class="anni-actions">
             <button class="btn btn-primary" onclick="document.getElementById('identity').scrollIntoView({behavior:'smooth'})">
               우리가 믿는 것
@@ -1171,24 +1217,6 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
   </div>
 </section>
 
-<!-- ============== CTA / CONTACT ============== -->
-<section class="editorial" id="contact">
-  <div class="container">
-    <div class="cta-block reveal">
-      <div class="inner">
-        <span class="eyebrow" data-k="contact.eyebrow">Contact · 2026</span>
-        <h3 data-k="contact.title">세상의 모든 이야기는<br><strong>소중합니다.</strong></h3>
-        <p data-k="contact.body">제휴, 솔루션 도입, 전시 협업, 투자 제안 — 어떤 형태든 환영합니다. 여러분의 이야기를 보내주세요. 24시간 안에 회신드리겠습니다.</p>
-        <div class="cta-row">
-          <button class="btn btn-primary" onclick="alert('연결: yohan@papascompany.co.kr')" data-k="contact.btn1">yohan@papascompany.co.kr
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></button>
-          <button class="btn btn-ghost-dark" onclick="window.print()" data-k="contact.btn2">Deck 다운로드</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============== PORTFOLIO ============== -->
 <section class="editorial surface-dark" id="portfolio">
   <div class="container">
@@ -1197,137 +1225,163 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
         <div class="section-eyebrow" data-k="portfolio.eyebrow">Portfolio</div>
         <h2 class="section-title" data-k="portfolio.title">우리가 기록하고 펼친<br><strong>이야기들.</strong></h2>
       </div>
-      <p class="section-lead" data-k="portfolio.lead">파파스컴퍼니가 직접 기획·개발한 웹·모바일 프로덕트입니다. 카드를 클릭하면 실제 서비스가 새 탭에서 열립니다.</p>
+      <p class="section-lead" data-k="portfolio.lead">전부 파파스컴퍼니가 직접 기획·개발해 운영하는 서비스입니다. 기록·편집·인쇄·보존 — 하나의 파이프라인 위에서 태어났습니다. 카드를 클릭하면 실제 서비스가 열립니다.</p>
     </div>
 
     <div class="portfolio-grid reveal-stagger">
-      <!-- 카드를 클릭하면 새 탭으로 해당 사이트가 열립니다. 이미지: /img/프로젝트명.png -->
       <a class="tile" href="https://storige.co.kr" target="_blank" rel="noopener noreferrer" data-href-k="pf0.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf0.tag">POD 출판</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
           <img src="img/storige.co.kr.webp" alt="Storige" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf0.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf0.title">Storige</h4><p data-k="pf0.desc">storige.co.kr</p></div>
+        <div class="tile-info"><h4 data-k="pf0.title">Storige</h4><p data-k="pf0.desc">포토북·자서전 POD 출판 브랜드 — 세상의 모든 이야기가 저장되는 곳</p></div>
       </a>
 
-      <a class="tile" href="https://storige.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf1.href">
+      <a class="tile" href="https://mystory-khaki.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf1.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf1.tag">AI 자서전</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/storige.webp" alt="Storige (Vercel)" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf1.img">
+          <img src="img/mystory.webp" alt="나의이야기" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf1.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf1.title">Storige <span style="opacity:.5;font-weight:400">· Vercel</span></h4><p data-k="pf1.desc">storige.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf1.title">나의이야기</h4><p data-k="pf1.desc">AI 인터뷰로 어르신의 인생을 한 권의 자서전으로</p></div>
       </a>
 
-      <a class="tile" href="https://kidsmemo.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf2.href">
+      <a class="tile" href="https://100pbooks.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf2.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf2.tag">AI 포토북</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/kidsmemo.webp" alt="KidsMemo" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf2.img">
+          <img src="img/100pMbooks.webp" alt="100P Books" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf2.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf2.title">KidsMemo</h4><p data-k="pf2.desc">kidsmemo.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf2.title">100P Books</h4><p data-k="pf2.desc">사진 100장을 올리면 AI가 배치하는 폴라로이드 포토북</p></div>
       </a>
 
-      <a class="tile" href="https://cardcraft-ai-peach.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf3.href">
+      <a class="tile" href="https://sharesnap-three.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf3.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf3.tag">사진 공유</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/cardcraft-ai.webp" alt="CardCraft AI" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf3.img">
+          <img src="img/sharesnap.webp" alt="ShareSnap" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf3.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf3.title">CardCraft AI</h4><p data-k="pf3.desc">cardcraft-ai-peach.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf3.title">ShareSnap</h4><p data-k="pf3.desc">카톡 1탭으로 모임 사진을 모아 자동 편집 포토북으로</p></div>
       </a>
 
-      <a class="tile" href="https://sharesnap-three.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf4.href">
+      <a class="tile" href="https://storywork-editor-web.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf4.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf4.tag">AI 저작 도구</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/sharesnap.webp" alt="ShareSnap" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf4.img">
+          <img src="img/storywork-editor-web.webp" alt="스토리워크" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf4.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf4.title">ShareSnap</h4><p data-k="pf4.desc">sharesnap-three.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf4.title">스토리워크</h4><p data-k="pf4.desc">대본을 붙여넣으면 AI가 콘티를 그려 POD 인쇄까지 — 특허 기반 저작 엔진</p></div>
       </a>
 
-      <a class="tile" href="https://storywork-editor-web.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf5.href">
+      <a class="tile" href="https://printcard-studio.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf5.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf5.tag">인쇄 SaaS</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/storywork-editor-web.webp" alt="Storywork Editor" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf5.img">
+          <img src="img/printcard-studio.webp" alt="JumboCard Studio" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf5.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf5.title">Storywork Editor</h4><p data-k="pf5.desc">storywork-editor-web.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf5.title">JumboCard Studio</h4><p data-k="pf5.desc">아이 사진 한 장으로 낱말·학습카드를 만들어 바로 인쇄</p></div>
       </a>
 
       <a class="tile" href="https://frameshop-snowy.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf6.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf6.tag">액자 커머스</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
           <img src="img/frameshop.webp" alt="FrameShop" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf6.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf6.title">FrameShop</h4><p data-k="pf6.desc">frameshop-snowy.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf6.title">FrameShop</h4><p data-k="pf6.desc">사진·명화를 300dpi로 인쇄하는 맞춤 액자 제작·배송</p></div>
       </a>
 
-      <a class="tile" href="https://md2books.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf7.href">
+      <a class="tile" href="https://kidsmemo.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf7.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf7.tag">교육기관 SaaS</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/md2books.webp" alt="MD2Books" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf7.img">
+          <img src="img/kidsmemo.webp" alt="KidsMemo" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf7.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf7.title">MD2Books</h4><p data-k="pf7.desc">md2books.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf7.title">KidsMemo</h4><p data-k="pf7.desc">어린이집·유치원 행사와 학부모 안내문을 한 번에 — 점보키즈 연동</p></div>
       </a>
 
-      <a class="tile" href="https://100pbooks.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf8.href">
+      <a class="tile" href="https://bookmoa-mobile.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf8.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf8.tag">인쇄 견적</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/100pMbooks.webp" alt="100P Books" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf8.img">
+          <img src="img/bookmoa-mobile.webp" alt="북모아 모바일" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf8.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf8.title">100P Books</h4><p data-k="pf8.desc">100pbooks.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf8.title">북모아 모바일</h4><p data-k="pf8.desc">동화책·교재·보고서 소량 인쇄, 모바일 실시간 견적·주문</p></div>
       </a>
 
-      <a class="tile" href="https://productcraft-ai.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf9.href">
+      <a class="tile" href="https://md2books.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf9.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf9.tag">셀프퍼블리싱</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/productcraft-ai.webp" alt="ProductCraft AI" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf9.img">
+          <img src="img/md2books.webp" alt="MD2Books" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf9.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf9.title">ProductCraft AI</h4><p data-k="pf9.desc">productcraft-ai.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf9.title">MD2Books</h4><p data-k="pf9.desc">마크다운 원고를 표지 디자인부터 인쇄 주문까지 한 권의 책으로</p></div>
       </a>
 
-      <a class="tile" href="https://printcard-studio.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf10.href">
+      <a class="tile" href="https://storige.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf10.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf10.tag">디지털 헤리티지</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/printcard-studio.webp" alt="PrintCard Studio" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf10.img">
+          <img src="img/storige.webp" alt="스토리지 이야기저장소" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf10.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf10.title">PrintCard Studio</h4><p data-k="pf10.desc">printcard-studio.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf10.title">스토리지 이야기저장소</h4><p data-k="pf10.desc">일기·편지·AI 자서전을 기록해 가족에게 남기는 플랫폼</p></div>
       </a>
 
-      <a class="tile" href="https://bookmoa-mobile.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf11.href">
+      <a class="tile" href="https://cardcraft-ai-peach.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf11.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf11.tag">AI 콘텐츠</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/bookmoa-mobile.webp" alt="Bookmoa Mobile" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf11.img">
+          <img src="img/cardcraft-ai.webp" alt="CardCraft AI" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf11.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf11.title">Bookmoa Mobile</h4><p data-k="pf11.desc">bookmoa-mobile.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf11.title">CardCraft AI</h4><p data-k="pf11.desc">주제 한 줄로 30초 만에 SNS 카드뉴스 자동 생성</p></div>
       </a>
 
-      <a class="tile" href="https://frontend-beta-two-66.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf12.href">
+      <a class="tile" href="https://productcraft-ai.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf12.href">
         <div class="tile-poster">
+          <span class="tile-platform" data-k="pf12.tag">AI 커머스</span>
           <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/frontend.webp" alt="Frontend" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf12.img">
+          <img src="img/productcraft-ai.webp" alt="ProductCraft AI" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf12.img">
         </div>
-        <div class="tile-info"><h4 data-k="pf12.title">Frontend</h4><p data-k="pf12.desc">frontend-beta-two-66.vercel.app</p></div>
+        <div class="tile-info"><h4 data-k="pf12.title">ProductCraft AI</h4><p data-k="pf12.desc">제품 사진 한 장으로 상품명·상세설명·썸네일 자동 생성</p></div>
       </a>
+    </div>
+  </div>
+</section>
 
-      <a class="tile" href="https://bowlingclub-kiro.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf13.href">
-        <div class="tile-poster">
-          <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/bowlingclub-kiro.webp" alt="Bowlingclub Kiro" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf13.img">
+<!-- ============== CTA / CONTACT ============== -->
+<section class="editorial" id="contact">
+  <div class="container">
+    <div class="cta-block reveal">
+      <div class="inner">
+        <span class="eyebrow" data-k="contact.eyebrow">Contact</span>
+        <h3 data-k="contact.title">세상의 모든 이야기는<br><strong>소중합니다.</strong></h3>
+        <p data-k="contact.body">자서전 한 권부터 인쇄 솔루션 도입, 전시·제휴·투자 제안까지 — 어떤 이야기든 환영합니다. 24시간 안에 회신드리겠습니다.</p>
+        <div class="cta-tracks">
+          <div class="cta-track">
+            <div class="t-label" data-k="track0.label">개인 · 가족</div>
+            <h4 data-k="track0.title">내 이야기를 책으로</h4>
+            <p data-k="track0.desc">포토북부터 AI 자서전까지. 부모님의 이야기, 아이의 첫해, 나의 기록을 한 권으로 남기세요.</p>
+            <a class="btn btn-ghost-dark" href="https://storige.co.kr" target="_blank" rel="noopener noreferrer" data-k="track0.btn" data-href-k="track0.btnHref">자서전 · 포토북 시작하기</a>
+          </div>
+          <div class="cta-track">
+            <div class="t-label" data-k="track1.label">인쇄소 · 출판사 · 기관</div>
+            <h4 data-k="track1.title">POD 솔루션 도입</h4>
+            <p data-k="track1.desc">자동견적 · Web2Print · MES · 온디맨드까지. 인쇄 운영을 SaaS급으로 바꾸는 스택을 도입하세요.</p>
+            <a class="btn btn-ghost-dark" href="mailto:yohan@papascompany.co.kr?subject=%5B%EC%86%94%EB%A3%A8%EC%85%98%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98%5D" data-k="track1.btn" data-href-k="track1.btnHref">솔루션 도입 상담</a>
+          </div>
+          <div class="cta-track">
+            <div class="t-label" data-k="track2.label">제휴 · 전시 · 투자</div>
+            <h4 data-k="track2.title">함께 만들 이야기</h4>
+            <p data-k="track2.desc">전시 협업, IP 라이센싱, 파트너십, 투자 제안 — 파파스의 다음 챕터를 함께 쓰세요.</p>
+            <a class="btn btn-ghost-dark" href="mailto:yohan@papascompany.co.kr?subject=%5B%EC%A0%9C%ED%9C%B4%C2%B7%ED%88%AC%EC%9E%90%20%EC%A0%9C%EC%95%88%5D" data-k="track2.btn" data-href-k="track2.btnHref">제안 보내기</a>
+          </div>
         </div>
-        <div class="tile-info"><h4 data-k="pf13.title">Bowlingclub Kiro</h4><p data-k="pf13.desc">bowlingclub-kiro.vercel.app</p></div>
-      </a>
-
-      <a class="tile" href="https://mystory-khaki.vercel.app" target="_blank" rel="noopener noreferrer" data-href-k="pf14.href">
-        <div class="tile-poster">
-          <span class="tile-visit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="8 7 17 7 17 16"></polyline></svg></span>
-          <img src="img/mystory.webp" alt="MyStory" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf14.img">
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:yohan@papascompany.co.kr" data-k="contact.btn1" data-href-k="contact.btn1Href">yohan@papascompany.co.kr
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
+          <a class="btn btn-ghost-dark" href="tel:0222735131" data-k="contact.btn2" data-href-k="contact.btn2Href">02-2273-5131</a>
         </div>
-        <div class="tile-info"><h4 data-k="pf14.title">MyStory</h4><p data-k="pf14.desc">mystory-khaki.vercel.app</p></div>
-      </a>
-
-      <!-- Fisher King — 링크 미정, 이미지만 표시 (URL 받으면 <a target=_blank> 로 전환) -->
-      <div class="tile tile-nolink">
-        <div class="tile-poster">
-          <img src="img/fisher-king.webp" alt="Fisher King" loading="lazy" onerror="this.style.display='none';this.parentElement&&this.parentElement.classList.add('img-fallback')" data-src-k="pf15.img">
-        </div>
-        <div class="tile-info"><h4 data-k="pf15.title">Fisher King</h4><p style="opacity:.6" data-k="pf15.desc">링크 준비 중</p></div>
       </div>
     </div>
   </div>
@@ -1346,7 +1400,7 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
         <ul>
           <li><a href="#story-intro" data-k="footer.col0_link0">소개</a></li>
           <li><a href="#identity" data-k="footer.col0_link1">브랜드</a></li>
-          <li><a href="#contact" data-k="footer.col0_link2">채용</a></li>
+          <li><a href="#stats" data-k="footer.col0_link2">실적·연혁</a></li>
           <li><a href="#contact" data-k="footer.col0_link3">파트너십</a></li>
         </ul>
       </div>
@@ -1381,18 +1435,19 @@ h1,h2,h3,h4,h5,h6,.section-title{font-family:'Pretendard', system-ui, sans-serif
       <div class="footer-col">
         <h6 data-k="footer.col4_title">연결</h6>
         <ul>
-          <li><a href="#contact" data-k="footer.col4_link0">yohan@papascompany.co.kr</a></li>
-          <li><a href="#" data-k="footer.col4_link1">LinkedIn</a></li>
-          <li><a href="#" data-k="footer.col4_link2">Brunch</a></li>
-          <li><a href="#" data-k="footer.col4_link3">Newsletter</a></li>
+          <li><a href="mailto:yohan@papascompany.co.kr" data-k="footer.col4_link0">yohan@papascompany.co.kr</a></li>
+          <li><a href="tel:0222735131" data-k="footer.col4_link1">02-2273-5131</a></li>
+          <li><a href="https://storige.co.kr" target="_blank" rel="noopener noreferrer" data-k="footer.col4_link2">Storige</a></li>
+          <li><a href="https://frameshop-snowy.vercel.app" target="_blank" rel="noopener noreferrer" data-k="footer.col4_link3">FrameShop</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="copy" data-k="footer.bottom0">© 2026 <strong>PAPAS COMPANY Inc.</strong> All Stories Reserved.<br>
-        v3.0 · Memoir & Print Tech Studio · Built for global IP delivery.</div>
-      <div class="legal" data-k="footer.bottom1">대표: 조요한 · 사업자등록번호: 000-00-00000<br>
-        주소: Republic of Korea · contact@papas.company</div>
+        Since 2007 · Print × AI Story Tech · Built for the next generation's legacy.</div>
+      <div class="legal" data-k="footer.bottom1">(주)파파스컴퍼니 · 대표: 조요한 · 사업자등록번호: 276-88-00212 · 대표전화: 02-2273-5131<br>
+        본사: 서울시 종로구 지봉로4길 19 시즌빌딩 1층 i-15호 · 제작본부: 경기도 고양시 덕양구 통일로 140 삼송테크노밸리 B동 4층 422호<br>
+        통신판매업신고: 2016-서울강남-00140 · 특허등록 제10-2711423호(콘티제네레이터) · yohan@papascompany.co.kr</div>
     </div>
   </div>
 </footer>
@@ -1618,7 +1673,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && mobileNav.
 window.addEventListener('resize', () => { if (window.innerWidth > 880 && mobileNav.classList.contains('open')) setMenu(false); });
 
 /* ============== Active section in nav + thumb tray ============== */
-const sections = ['story-intro','solutions','lineup','pipeline','stats','anniversary','roadmap','identity','contact','portfolio'];
+const sections = ['story-intro','solutions','lineup','pipeline','stats','anniversary','roadmap','identity','portfolio','contact'];
 const navLinks = document.querySelectorAll('.nav-links a');
 const thumbs = document.querySelectorAll('.thumb');
 function updateActive(){
