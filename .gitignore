@@ -3,3 +3,6 @@
 node_modules
 *.log
 .claude/
+
+# Claude Code 로컬 전용 지침(커밋 금지)
+CLAUDE.local.md
