@@ -10,7 +10,7 @@
 
 ## 배포
 
-GitHub master 브랜치 push 시 Vercel이 자동 배포.
+GitHub `main` 브랜치 push 시 Vercel이 자동으로 Production 배포.
 
 | 환경 | URL |
 |---|---|

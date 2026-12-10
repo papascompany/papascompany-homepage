@@ -10,8 +10,6 @@
 | 운영 | https://papascompany.co.kr · https://papascompany-homepage.vercel.app |
 | 배포 | `main` push → Vercel 자동 Production 배포(Vercel 설정: Framework 'Other' · Root `.` · Production Branch `main` · 빌드 없음 — 저장소 루트를 그대로 서빙) |
 
-⚠️ `README.md` 의 "master 브랜치 push" 는 낡았다 — 실제 기본 브랜치와 `api/publish.js` 의 `GH_BRANCH` 기본값은 `main`.
-
 ## 명령
 
 ```bash
